@@ -22,6 +22,7 @@ use craft\events\RegisterElementSourcesEvent;
 use craft\events\RegisterEmailMessagesEvent;
 use craft\events\UserEvent;
 use craft\events\UserGroupsAssignEvent;
+use craft\helpers\Html;
 use craft\helpers\Queue;
 use craft\mail\Mailer;
 use craft\mail\Message;
@@ -78,6 +79,8 @@ class UserRegistrationModule extends Module
     public const AWAITING_APPROVAL_SOURCE = 'educators-awaiting-approval';
     public const PREAPPROVAL_SET = 'educatorPreapprovals';
     public const PREAPPROVAL_FIELD = 'preapprovedEducatorEmails';
+    /** Matches email-shaped substrings; mirrored in UserRegistrationModule.js. */
+    public const EMAIL_PATTERN = '/[a-z0-9.!#$%&\'*+\/=?^_`{|}~-]+@[a-z0-9-]+(?:\.[a-z0-9-]+)+/i';
 
     /** Whether the module itself is approving, bypassing the field guard. */
     private bool $systemApproval = false;
@@ -239,13 +242,9 @@ class UserRegistrationModule extends Module
 			}
 		);
 
-		Event::on(
-			GlobalSet::class,
-			Element::EVENT_AFTER_SAVE,
-			function (ModelEvent $event) {
-				$this->approveListedEducators($event->sender);
-			}
-		);
+		Craft::$app->getView()->hook('cp.globals.edit.content', function (array &$context) {
+			return $this->preapprovalButtonHtml($context['globalSet'] ?? null);
+		});
 
 /**
  * Logging in Craft involves using one of the following methods:
@@ -445,21 +444,55 @@ class UserRegistrationModule extends Module
 	}
 
 	/**
-	 * Approves pending educators whose emails are on the saved pre-approval list.
+	 * Renders the file import and "Save and approve listed educators" buttons for the pre-approval global set.
 	 *
-	 * @param GlobalSet $set
+	 * @param GlobalSet|null $set
+	 * @return string
 	 */
-	protected function approveListedEducators(GlobalSet $set): void
+	protected function preapprovalButtonHtml(?GlobalSet $set): string
 	{
-		if ($set->handle !== self::PREAPPROVAL_SET || $set->propagating) {
-			return;
+		if (!$set || $set->handle !== self::PREAPPROVAL_SET) {
+			return '';
 		}
 
-		$emails = $this->parseEmails((string)$set->getFieldValue(self::PREAPPROVAL_FIELD));
+		$buttons = Html::button('Import emails from file…', [
+			'type' => 'button',
+			'class' => 'btn',
+			'data' => ['preapproval-import' => true],
+		]) . Html::input('file', null, null, [
+			'class' => 'hidden',
+			'accept' => '.csv,.txt,text/csv,text/plain',
+			'data' => ['preapproval-file' => true],
+		]);
+
+		if ($this->canApprove()) {
+			$buttons .= Html::button('Save and approve listed educators', [
+				'type' => 'button',
+				'class' => ['btn', 'submit', 'formsubmit'],
+				'data' => [
+					'action' => 'user-registration-module/preapprovals/save-and-approve',
+					'confirm' => 'Save the list and approve every waiting educator on it? Each will be emailed a link to activate their account.',
+				],
+			]);
+		}
+
+		return Html::tag('hr') .
+			Html::tag('div', $buttons, ['class' => ['flex', 'flex-nowrap']]) .
+			Html::tag('p', 'Imports add any email addresses found in a CSV or text file to the list. Review the list, then save.', ['class' => ['light', 'smalltext']]);
+	}
+
+	/**
+	 * Approves pending educators whose emails are on the saved pre-approval list.
+	 *
+	 * @return int Number of educators approved
+	 */
+	public function approveListedEducators(): int
+	{
+		$emails = $this->preapprovedEmails();
 		$group = Craft::$app->getUserGroups()->getGroupByHandle('educators');
 
 		if (!$emails || !$group) {
-			return;
+			return 0;
 		}
 
 		$approved = 0;
@@ -475,7 +508,9 @@ class UserRegistrationModule extends Module
 			}
 		}
 
-		Craft::info("Pre-approval list saved; approved {$approved} waiting educators.", __METHOD__);
+		Craft::info("Approved {$approved} waiting educators from the pre-approval list.", __METHOD__);
+
+		return $approved;
 	}
 
 	/**
@@ -491,15 +526,15 @@ class UserRegistrationModule extends Module
 	}
 
 	/**
-	 * Splits text on commas, semicolons and whitespace into unique, valid, lowercased emails.
+	 * Extracts unique, valid, lowercased emails from text.
 	 *
 	 * @param string $text
 	 * @return string[]
 	 */
 	protected function parseEmails(string $text): array
 	{
-		$tokens = preg_split('/[\s,;]+/', strtolower($text), -1, PREG_SPLIT_NO_EMPTY);
-		$emails = array_filter($tokens, fn($token) => filter_var($token, FILTER_VALIDATE_EMAIL) !== false);
+		preg_match_all(self::EMAIL_PATTERN, strtolower($text), $matches);
+		$emails = array_filter($matches[0], fn($match) => filter_var($match, FILTER_VALIDATE_EMAIL) !== false);
 
 		return array_values(array_unique($emails));
 	}
