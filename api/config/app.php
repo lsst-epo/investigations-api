@@ -19,6 +19,8 @@
 
 use craft\helpers\App;
 use modules\investigations\Module;
+use craft\helpers\MailerHelper;
+use craft\mail\transportadapters\Smtp;
 
 return [
     'id' => App::env('APP_ID') ?: 'CraftCMS',
@@ -53,6 +55,23 @@ return [
             'class' => craft\queue\Queue::class,
             'ttr' => App::env('QUEUE_TTR'),
         ],
+        'mailer' => function () {
+            $config = App::mailerConfig();
+
+            $adapter = MailerHelper::createTransportAdapter(
+                Smtp::class,
+                [
+                    'host' => App::env('EMAIL_SMTP_HOST_NAME'),
+                    'port' => App::env('EMAIL_SMTP_PORT'),
+                    'encryptionMethod' => 'tls',
+                    'useAuthentication' => false
+                ]
+            );
+
+            $config['transport'] = $adapter->defineTransport();
+
+            return Craft::createObject($config);
+        }
     ],
     'bootstrap' => ['investigations'],
 ];
