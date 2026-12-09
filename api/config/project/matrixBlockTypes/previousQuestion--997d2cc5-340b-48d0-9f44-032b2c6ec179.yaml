@@ -68,6 +68,8 @@ fields:
                       - textarea
                       - number
                       - tabular
+                      - select
+                      - multiPart
                   -
                     - fieldUid
                     - a966d509-84b0-43ab-9a5b-42590a5fb537 # Answer Type
