@@ -1,4 +1,4 @@
-dateModified: 1793310057
+dateModified: 1797026667
 elementSources:
   craft\elements\Entry:
     -
@@ -385,6 +385,7 @@ meta:
     a193e003-8cfa-4530-8d20-6d61a7deaf5e: 'Isochrone Plot' # Isochrone Plot
     a531c6b8-3ef6-480b-8840-babb586617bc: Options # Options
     a966d509-84b0-43ab-9a5b-42590a5fb537: 'Answer Type' # Answer Type
+    a7304bdf-a4cf-4631-8c1f-40faf7e7e10f: 'Trend Line Direction' # Trend Line Direction
     a21669e6-f3bf-468a-b817-59c7345dd1c7: 'Cell Width' # Cell Width
     aac99cbe-8a05-4184-8002-b5cfc60bce94: 'Landing Navigation' # Landing Navigation
     ab72fa36-7d27-4d81-b890-6847d2fafda9: 'Histogram Points' # Histogram Points
@@ -411,6 +412,7 @@ meta:
     ba6494d9-36e8-40ee-9284-c56783357043: 'Interaction Group' # Interaction Group
     bad8a706-ea60-4282-b1da-3c9ee5f2111a: Caption # Caption
     bd852c1a-87ab-46e1-b084-83fdcdd30b20: 'Focal Point Y' # Focal Point Y
+    bde9272d-836c-4e1c-b78f-72fed56ad6f2: 'Trend Line Label' # Trend Line Label
     be5b1aeb-8cbb-4460-a87d-d1ebe0a4fbf8: 'Group Name' # Group Name
     bf080076-0029-4fb7-9562-4da97d31c0b4: LaTeX # LaTeX
     bf8e5e1c-32ad-476f-b9fd-13bbc793c127: 'Orbital Datasets' # Orbital Datasets
