@@ -12,6 +12,17 @@ settings:
       __assoc__:
         -
           - label
+          - None
+        -
+          - value
+          - none
+        -
+          - default
+          - ''
+    -
+      __assoc__:
+        -
+          - label
           - Up
         -
           - value

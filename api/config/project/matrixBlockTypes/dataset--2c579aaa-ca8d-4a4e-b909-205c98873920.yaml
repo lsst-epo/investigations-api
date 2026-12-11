@@ -101,13 +101,37 @@ fieldLayouts:
             userCondition: null
             warning: null
             width: 50
+          -
+            elementCondition: null
+            fieldUid: bde9272d-836c-4e1c-b78f-72fed56ad6f2 # Trend Line Label
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 11548ecc-9bce-4bda-8279-1ce38a5b4e0d
+            userCondition: null
+            warning: null
+            width: 50
+          -
+            elementCondition: null
+            fieldUid: a7304bdf-a4cf-4631-8c1f-40faf7e7e10f # Trend Line Direction
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: bf57b0fc-a155-47b4-bd98-d597a750e6e6
+            userCondition: null
+            warning: null
+            width: 50
         name: Content
         uid: b2dcab2e-ea17-4191-ad45-a6425d824885
         userCondition: null
 fields:
   00e493e1-05d4-43b3-a816-148fbb7d472b: # Color Scheme
     columnSuffix: vcnpplep
-    contentColumnType: string(3)
+    contentColumnType: string(7)
     fieldGroup: null
     handle: colorScheme
     instructions: null
@@ -120,10 +144,76 @@ fields:
           __assoc__:
             -
               - label
-              - TBD
+              - Default
             -
               - value
-              - tbd
+              - default
+            -
+              - default
+              - ''
+        -
+          __assoc__:
+            -
+              - label
+              - Red
+            -
+              - value
+              - red
+            -
+              - default
+              - ''
+        -
+          __assoc__:
+            -
+              - label
+              - Orange
+            -
+              - value
+              - orange
+            -
+              - default
+              - ''
+        -
+          __assoc__:
+            -
+              - label
+              - Yellow
+            -
+              - value
+              - yellow
+            -
+              - default
+              - ''
+        -
+          __assoc__:
+            -
+              - label
+              - Green
+            -
+              - value
+              - green
+            -
+              - default
+              - ''
+        -
+          __assoc__:
+            -
+              - label
+              - Blue
+            -
+              - value
+              - blue
+            -
+              - default
+              - ''
+        -
+          __assoc__:
+            -
+              - label
+              - Purple
+            -
+              - value
+              - purple
             -
               - default
               - ''
@@ -286,6 +376,53 @@ fields:
     translationKeyFormat: null
     translationMethod: site
     type: craft\fields\Assets
+  a7304bdf-a4cf-4631-8c1f-40faf7e7e10f: # Trend Line Direction
+    columnSuffix: yirkxegb
+    contentColumnType: string(4)
+    fieldGroup: null
+    handle: trendLineDirection
+    instructions: null
+    name: 'Trend Line Direction'
+    searchable: false
+    settings:
+      columnType: null
+      options:
+        -
+          __assoc__:
+            -
+              - label
+              - None
+            -
+              - value
+              - none
+            -
+              - default
+              - ''
+        -
+          __assoc__:
+            -
+              - label
+              - Up
+            -
+              - value
+              - up
+            -
+              - default
+              - ''
+        -
+          __assoc__:
+            -
+              - label
+              - Down
+            -
+              - value
+              - down
+            -
+              - default
+              - ''
+    translationKeyFormat: null
+    translationMethod: none
+    type: craft\fields\Dropdown
   b70445d4-f7f5-4b99-89a8-7e917ec064d4: # Y-axis Maximum
     columnSuffix: ncnilmda
     contentColumnType: 'decimal(12,2)'
@@ -307,6 +444,26 @@ fields:
     translationKeyFormat: null
     translationMethod: none
     type: craft\fields\Number
+  bde9272d-836c-4e1c-b78f-72fed56ad6f2: # Trend Line Label
+    columnSuffix: oxrktmgy
+    contentColumnType: text
+    fieldGroup: null
+    handle: trendLineLabel
+    instructions: null
+    name: 'Trend Line Label'
+    searchable: false
+    settings:
+      byteLimit: null
+      charLimit: null
+      code: false
+      columnType: null
+      initialRows: 4
+      multiline: false
+      placeholder: null
+      uiMode: normal
+    translationKeyFormat: null
+    translationMethod: none
+    type: craft\fields\PlainText
 handle: dataset
 name: Dataset
 sortOrder: 1
