@@ -1,4 +1,4 @@
-dateModified: 1793310057
+dateModified: 1797027433
 elementSources:
   craft\elements\Entry:
     -
@@ -184,6 +184,7 @@ meta:
     05b71c40-b1ec-4b33-ac48-b9b0c7fc81b6: Description # Description
     5ba1ef40-9a18-42fc-8ed2-163173338bd2: 'Row Content' # Row Content
     5bfc1518-54f5-4b2a-86e8-02a16537b8cf: Y-value # Y-value
+    05c4bf1b-4259-4bf9-a119-d9bddf54ced3: 'Hubble Plotter (Fill-in)' # Hubble Plotter (Fill-in)
     05c88228-ab95-4d35-b01d-862621357c49: Title # Title
     5d5bf9ad-cc81-4b24-a0c7-92606dc0fed5: 'Default Value' # Default Value
     5d368cf9-f0a1-4097-8d89-fcf6b4e36e1b: Velocity # Velocity
@@ -273,6 +274,7 @@ meta:
     58fadcb1-b816-4101-b897-93ebdc5cb924: 'Hubble Plot Datasets' # Hubble Plot Datasets
     060c8271-04e4-43af-9385-a7869562d048: 'Default Zoom' # Default Zoom
     61e0fe59-d439-429c-b783-2d71fe4c5d44: 'Y-axis Maximum' # Y-axis Maximum
+    63eb31be-4e5d-4ca6-8939-fbf415dba501: 'Referenced Question Entry (Additional)' # Referenced Question Entry (Additional)
     69b9ee9d-95c5-46a4-a1df-61f6c44a26ad: 'Show Sibling Nav' # Show Sibling Nav
     69cb131c-4118-487d-84be-d370e75627bd: Text # Text
     71b3bf66-70f5-4af6-8020-aab77b765608: Video # Video
@@ -281,6 +283,7 @@ meta:
     75b9158d-af71-42ce-8daa-5a026215d2a9: 'Sortable Table Data' # Sortable Table Data
     77f02908-0342-4917-9d14-38f769d15c39: Pages # Pages
     79f2f742-966c-42df-9d04-8492d456325c: Minimum # Minimum
+    85b730e2-ba1c-438f-a9e1-5604965af1a5: 'Render Answers as Table' # Render Answers as Table
     87fc48a5-a399-4ce1-a7ca-2dadfd1e1445: 'Camera Filter Tool' # Camera Filter Tool
     90aa9610-a9c9-4531-95f8-d0068046ae25: 'Sort Options' # Sort Options
     97b1eac4-24b1-43ea-8973-96df51f3285a: Orientation # Orientation
@@ -304,9 +307,11 @@ meta:
     635c41e4-29a8-42de-965b-e30c5beb0685: Text # Text
     693f669b-ba6e-4c91-adad-2543fcd62554: 'Galactic Latitude' # Galactic Latitude
     721d7a12-d399-4504-bbeb-0fa6d88d72b7: 'Color Filter Tool Block' # Color Filter Tool Block
+    747ba463-b7a7-409e-a758-d482f989aaab: 'Hubble Plotter Tool' # Hubble Plotter Tool
     839bfa4f-5a09-4b32-b1eb-e0fef7b7beda: 'Table Row' # Table Row
     852df24b-f90e-486b-a371-b47ca241a84e: 'Y-axis Label' # Y-axis Label
     0858f6fa-7030-4326-943d-7242b6db3feb: Row # Row
+    895e6a0b-5dd3-4a78-943c-ff3d2640a4cb: Galaxy # Galaxy
     907a99bf-dc51-40c8-8117-c9686eddea0d: 'Include Scatter Plot' # Include Scatter Plot
     919ed98f-d33e-4fae-adc0-2253a155246f: 'Question Text' # Question Text
     986be506-1a98-4a56-9a16-1e2270071a95: isActive # isActive
@@ -327,7 +332,9 @@ meta:
     6942a0c3-4eea-4597-a0ce-f8325e5bb06f: 'Isochrone Plot' # Isochrone Plot
     7543dced-6f4a-4963-80fe-ad215807e7ec: Objects # Objects
     8411ec2f-d089-4dbd-b1b1-5ab1f3bd1418: 'Nav Item' # Nav Item
+    8961a938-b14d-4152-97bb-c7def3078743: Title # Title
     9068dd8e-ad92-4925-ba1d-1fe180598462: Questions # Questions
+    9574e45a-8cfe-492b-860a-9f9a5b048da1: 'Referenced Question Entry' # Referenced Question Entry
     9748bbea-73ac-46cc-90b1-e6b8a6da31cd: Image # Image
     12542ae5-ac65-4cd8-bed8-12acd3c76abb: Max # Max
     23193ee2-e0a6-4405-8e0a-1ec6c93efe59: 'Sub Hero Text' # Sub Hero Text
@@ -335,6 +342,7 @@ meta:
     25548c53-93ad-43d8-b1b2-98ec35f624e1: Views # Views
     31815ced-cfa3-4ed2-a002-5705a2c6be4b: 'X-axis Minimum' # X-axis Minimum
     048379b3-5d56-46a2-bfe2-9690b4b57151: 'Investigation Entries' # Investigation Entries
+    53302e48-5c16-4e8e-8f37-b6199d61a523: 'Plottable Galaxies' # Plottable Galaxies
     54900b2d-b4ca-460f-a8e2-84db0ce759ac: Max # Max
     56651b9b-ef5e-4d00-9cfb-edfabbf54a7b: 'Vertical Alignment' # Vertical Alignment
     58870c93-0dd4-4657-89de-c08e599a2421: 'Full Width' # Full Width
@@ -484,7 +492,9 @@ meta:
     ea329674-292b-4e75-ad2d-d2596a4ec77a: 'Complex Table' # Complex Table
     eab5ef36-47c5-4357-9922-35f77a678df8: 'Orbital Sim Block' # Orbital Sim Block
     ec3b0890-016d-4cf5-82e6-b7434faaa8dd: 'Complex Table' # Complex Table
+    ec8968a3-2c21-44d5-8cfe-230bf241480f: 'Hubble Plot (Fill-in)' # Hubble Plot (Fill-in)
     efbf1b30-4cb7-4361-9f45-016d119aec06: 'Right Column' # Right Column
+    f3e591aa-7e5c-492c-9b79-9b70851c73dd: 'Show Trend Line' # Show Trend Line
     f4b5a1d9-424f-4bc1-a2ea-37b302b8dc32: 'Investigation Grid' # Investigation Grid
     f5a2bb9c-1491-4439-a169-d9b2891433a1: Declination # Declination
     f5c1748c-ed4d-4945-b2ca-0c4750c1bdf9: 'Orbital Sim Data' # Orbital Sim Data
@@ -496,6 +506,7 @@ meta:
     f7469ef4-1cc6-4236-9a47-b0a7cad50b6a: X # X
     f8832ac4-1064-4c31-9390-109641d13d12: 'Question Parts' # Question Parts
     f37616ca-49e9-4621-9cf1-aad81eef7f50: FilterImage # FilterImage
+    f5855581-1cdc-41a8-a259-eb37977d6425: Color # Color
     faf7713a-5140-4c2c-bf6e-8f8fe5bbf43e: 'X-axis Label' # X-axis Label
     fbb118b8-17f9-4ee4-8777-a330d2c3d75a: 'Featured Image' # Featured Image
     fbfbf05d-c7e1-4f6c-a093-47065f8d5095: Datasets # Datasets
