@@ -62,6 +62,29 @@ fieldLayouts:
                 -
                   class: craft\fields\conditions\OptionsFieldConditionRule
                   fieldUid: a966d509-84b0-43ab-9a5b-42590a5fb537 # Answer Type
+                  operator: in
+                  uid: 87242b12-79e2-445f-88d7-13636a87651f
+                  values:
+                    - widgetDataTable
+              elementType: craft\elements\Entry
+              fieldContext: global
+            fieldUid: 9574e45a-8cfe-492b-860a-9f9a5b048da1 # Referenced Question Entry
+            instructions: null
+            label: 'Previous Question Reference'
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 362fe0a1-fbd9-403c-a1cb-fb5971323d1a
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition:
+              class: craft\elements\conditions\entries\EntryCondition
+              conditionRules:
+                -
+                  class: craft\fields\conditions\OptionsFieldConditionRule
+                  fieldUid: a966d509-84b0-43ab-9a5b-42590a5fb537 # Answer Type
                   operator: ni
                   uid: fd072f0a-d8c6-4f97-85b8-ad9a61c6958b
                   values:
@@ -76,6 +99,29 @@ fieldLayouts:
             tip: null
             type: craft\fieldlayoutelements\CustomField
             uid: d27bc2b3-c7ee-4320-8a17-51f542cde29d
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition:
+              class: craft\elements\conditions\entries\EntryCondition
+              conditionRules:
+                -
+                  class: craft\fields\conditions\OptionsFieldConditionRule
+                  fieldUid: a966d509-84b0-43ab-9a5b-42590a5fb537 # Answer Type
+                  operator: in
+                  uid: e6e0af4a-1e68-4b83-9dc1-7e139fb7bac6
+                  values:
+                    - widgetDataTable
+              elementType: craft\elements\Entry
+              fieldContext: global
+            fieldUid: 4ac30e99-8845-43db-8796-2597945bdb54 # Widget Data Table
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: db69a3d2-a42e-4a98-90e4-536040fe42b1
             userCondition: null
             warning: null
             width: 100

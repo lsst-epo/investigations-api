@@ -1,4 +1,4 @@
-dateModified: 1797027433
+dateModified: 1797380660
 elementSources:
   craft\elements\Entry:
     -
@@ -172,6 +172,7 @@ meta:
     3d2f156c-e79c-44c4-bcc4-7963a5e70bac: 'Hubble Plot' # Hubble Plot
     3d1436c7-405b-4f39-9969-72d802bc684a: 'Show Details on Select' # Show Details on Select
     3e9ad357-be6a-4732-b068-33ca298d87db: 'Link text' # Link text
+    4ac30e99-8845-43db-8796-2597945bdb54: 'Widget Data Table' # Widget Data Table
     4b8139b2-36be-4510-aaeb-fa8579fb3273: 'Header Row' # Header Row
     4d4bea1a-66b1-4042-b30d-b5525fa9481d: Y-value # Y-value
     4e2a01a5-ed3f-4652-9d31-4c064ff91cc1: Label # Label
@@ -292,6 +293,7 @@ meta:
     222de7cf-741d-4d1f-b274-acc85a3c454c: 'Link To' # Link To
     245ba5b2-e81f-46c5-83fc-9821fca74630: 'Overlap Hero' # Overlap Hero
     297d2268-f298-40a1-bec3-a1c836a69e38: 'Source Selector' # Source Selector
+    314d484a-c91a-4421-8383-b047e7d40509: 'Data Key' # Data Key
     325b9f09-b0da-44b6-9cd7-885d7a29e53c: CTA # CTA
     356c97b0-54e5-44bb-901e-9d92a314134f: FR # FR
     367fe8fa-1963-4fe0-9e02-3c0866c0b5bb: 'Color Filter Tool Block' # Color Filter Tool Block
@@ -329,8 +331,10 @@ meta:
     5548ce5c-5ad4-494e-93be-8ff129618d20: Text # Text
     5599d188-862e-4717-b206-6aadd975c937: Common # Common
     5699d06a-7ff0-418a-aef5-c1ac65d997ff: 'Table Cell' # Table Cell
+    05992d8a-2a85-4e35-a5fd-387ed2933274: 'Widget Data Cell' # Widget Data Cell
     6942a0c3-4eea-4597-a0ce-f8325e5bb06f: 'Isochrone Plot' # Isochrone Plot
     7543dced-6f4a-4963-80fe-ad215807e7ec: Objects # Objects
+    8059d936-ebe9-41e8-b121-3de602111ec8: 'Text Cell' # Text Cell
     8411ec2f-d089-4dbd-b1b1-5ab1f3bd1418: 'Nav Item' # Nav Item
     8961a938-b14d-4152-97bb-c7def3078743: Title # Title
     9068dd8e-ad92-4925-ba1d-1fe180598462: Questions # Questions
@@ -341,6 +345,8 @@ meta:
     24907dba-daa7-4266-a917-8e6a8b7ad726: 'Filter Tool Actions' # Filter Tool Actions
     25548c53-93ad-43d8-b1b2-98ec35f624e1: Views # Views
     31815ced-cfa3-4ed2-a002-5705a2c6be4b: 'X-axis Minimum' # X-axis Minimum
+    42745cf1-cd47-42e5-9552-4f9308788b78: 'Data Key' # Data Key
+    47590eed-9326-455f-94f3-a764082c7d82: 'Previous Question' # Previous Question
     048379b3-5d56-46a2-bfe2-9690b4b57151: 'Investigation Entries' # Investigation Entries
     53302e48-5c16-4e8e-8f37-b6199d61a523: 'Plottable Galaxies' # Plottable Galaxies
     54900b2d-b4ca-460f-a8e2-84db0ce759ac: Max # Max
@@ -428,6 +434,7 @@ meta:
     c1d3dd5f-2677-4a76-8db8-9a2b4db13536: Min # Min
     c4a0ba18-ffd2-4399-b068-0fac98fee410: 'Number Validator' # Number Validator
     c5aab8e2-1748-43cd-97ec-3164090edd1a: 'Content Images' # Content Images
+    c5c480fd-5dfd-4bef-964c-c6dec499fbef: 'Question Cell' # Question Cell
     c6d1924e-d9ec-4547-bb6d-bddb9b46b774: Description # Description
     c7fda13a-8354-4260-a736-ca9b23fc3309: 'Hubble Plot Block' # Hubble Plot Block
     c22e4947-7fbb-488a-994f-246c31e27b95: Image # Image
@@ -463,11 +470,13 @@ meta:
     d5901e55-99c9-441a-937e-05a065d6e60b: Maximum # Maximum
     d6180a2a-48c9-42ce-a80f-8721282a126d: 'Previous Question' # Previous Question
     d8664bd7-03aa-40f4-9b66-9a53dcd0cc9f: 'Show Tabs' # Show Tabs
+    d40537f1-fde7-45e1-9d3e-2dfee2d46a27: Text # Text
     d8836548-0241-427c-8773-5568687a5da0: Color # Color
     dc1c3484-f028-4653-982b-a84e287d4c61: Equation # Equation
     dd3a1151-8de9-46f6-995f-c721fa29a07b: Option # Option
     dd4f7c39-ff32-47e4-b4eb-129bbf44b4a7: 'RTE Caption' # RTE Caption
     dd362aa4-c24c-4d2f-a867-d0baceacd50d: 'Object Name' # Object Name
+    dda9f7ae-70ba-4c6e-b949-7b4ff755aa2e: 'Table Row' # Table Row
     de62bfd1-4a89-4eef-901c-e9c2316c8327: Default # Default
     df067eb4-facb-4158-8bea-2b115e58135c: X-value # X-value
     df8afd02-7d4c-48ba-a195-801deb77ba4d: Callouts # Callouts
@@ -493,6 +502,7 @@ meta:
     eab5ef36-47c5-4357-9922-35f77a678df8: 'Orbital Sim Block' # Orbital Sim Block
     ec3b0890-016d-4cf5-82e6-b7434faaa8dd: 'Complex Table' # Complex Table
     ec8968a3-2c21-44d5-8cfe-230bf241480f: 'Hubble Plot (Fill-in)' # Hubble Plot (Fill-in)
+    eecba605-70ca-423e-80f9-97a88092ab84: Widget # Widget
     efbf1b30-4cb7-4361-9f45-016d119aec06: 'Right Column' # Right Column
     f3e591aa-7e5c-492c-9b79-9b70851c73dd: 'Show Trend Line' # Show Trend Line
     f4b5a1d9-424f-4bc1-a2ea-37b302b8dc32: 'Investigation Grid' # Investigation Grid
