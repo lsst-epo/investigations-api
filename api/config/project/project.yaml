@@ -1,4 +1,4 @@
-dateModified: 1797449881
+dateModified: 1797453610
 elementSources:
   craft\elements\Entry:
     -
@@ -314,6 +314,7 @@ meta:
     839bfa4f-5a09-4b32-b1eb-e0fef7b7beda: 'Table Row' # Table Row
     852df24b-f90e-486b-a371-b47ca241a84e: 'Y-axis Label' # Y-axis Label
     0858f6fa-7030-4326-943d-7242b6db3feb: Row # Row
+    873d4b31-11cb-4c98-81f0-b248a861e451: 'Hubble Plotter' # Hubble Plotter
     895e6a0b-5dd3-4a78-943c-ff3d2640a4cb: Galaxy # Galaxy
     907a99bf-dc51-40c8-8117-c9686eddea0d: 'Include Scatter Plot' # Include Scatter Plot
     919ed98f-d33e-4fae-adc0-2253a155246f: 'Question Text' # Question Text
