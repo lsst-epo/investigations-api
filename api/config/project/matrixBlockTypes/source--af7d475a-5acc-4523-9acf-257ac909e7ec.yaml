@@ -77,6 +77,30 @@ fieldLayouts:
             userCondition: null
             warning: null
             width: 50
+          -
+            elementCondition: null
+            fieldUid: 088c5276-f6ec-415d-8e6c-e2b659589ead # Distance
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 93e0c0c3-f7d2-43d5-a4bb-55f41f98935b
+            userCondition: null
+            warning: null
+            width: 50
+          -
+            elementCondition: null
+            fieldUid: 421366de-2591-4874-8aa1-0f0880cd8806 # Velocity
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 5071b5e1-4df6-41d4-8465-d63b624f0e5f
+            userCondition: null
+            warning: null
+            width: 50
         name: Content
         uid: ffba9251-2e58-4192-9314-a197ea6fbfc8
         userCondition: null
@@ -162,6 +186,46 @@ fields:
     translationKeyFormat: null
     translationMethod: none
     type: craft\fields\Number
+  088c5276-f6ec-415d-8e6c-e2b659589ead: # Distance
+    columnSuffix: qhlxserb
+    contentColumnType: text
+    fieldGroup: null
+    handle: distance
+    instructions: 'Data key: "distance"'
+    name: Distance
+    searchable: false
+    settings:
+      byteLimit: null
+      charLimit: null
+      code: false
+      columnType: null
+      initialRows: 4
+      multiline: false
+      placeholder: null
+      uiMode: normal
+    translationKeyFormat: null
+    translationMethod: none
+    type: craft\fields\PlainText
+  421366de-2591-4874-8aa1-0f0880cd8806: # Velocity
+    columnSuffix: orqmxuvw
+    contentColumnType: text
+    fieldGroup: null
+    handle: velocity
+    instructions: 'Data key: "velocity"'
+    name: Velocity
+    searchable: false
+    settings:
+      byteLimit: null
+      charLimit: null
+      code: false
+      columnType: null
+      initialRows: 4
+      multiline: false
+      placeholder: null
+      uiMode: normal
+    translationKeyFormat: null
+    translationMethod: none
+    type: craft\fields\PlainText
   4941158b-702a-45b4-8da5-12ed4202efae: # Name
     columnSuffix: aoiiofwp
     contentColumnType: text

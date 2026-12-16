@@ -33,6 +33,7 @@ scope:
   - 'entrytypes.16d66db4-47e3-4e22-a040-357377f43cb0:read' # Sortable Table
   - 'entrytypes.6c962924-3a8a-4330-8938-b2ad19bde173:read' # Orbital Sim
   - 'entrytypes.9c7ef975-de1b-4538-ab66-54d02b3bc079:read' # Hubble Plot
+  - 'entrytypes.05c4bf1b-4259-4bf9-a119-d9bddf54ced3:read' # Hubble Plotter (Fill-in)
   - 'volumes.7a4c811e-eb74-4c4b-ae64-134f2a4e2c3e:read' # Datasets
   - 'volumes.e16860ef-2ca8-4263-8a18-7cfcce7238c1:read' # Heroes
   - 'volumes.c5aab8e2-1748-43cd-97ec-3164090edd1a:read' # Content Images

@@ -1,4 +1,4 @@
-dateModified: 1797380660
+dateModified: 1797449881
 elementSources:
   craft\elements\Entry:
     -
@@ -286,6 +286,7 @@ meta:
     79f2f742-966c-42df-9d04-8492d456325c: Minimum # Minimum
     85b730e2-ba1c-438f-a9e1-5604965af1a5: 'Render Answers as Table' # Render Answers as Table
     87fc48a5-a399-4ce1-a7ca-2dadfd1e1445: 'Camera Filter Tool' # Camera Filter Tool
+    088c5276-f6ec-415d-8e6c-e2b659589ead: Distance # Distance
     90aa9610-a9c9-4531-95f8-d0068046ae25: 'Sort Options' # Sort Options
     97b1eac4-24b1-43ea-8973-96df51f3285a: Orientation # Orientation
     131ceffb-300f-415d-8cd5-a932d7529287: 'Read Only' # Read Only
@@ -360,6 +361,7 @@ meta:
     109801b3-a2ef-425d-ab7f-f816ea7dd13b: 'Table Cell' # Table Cell
     220292c8-0330-4dd4-aa84-f0eeec38fa4e: Text # Text
     223398db-b3af-4a6c-b2ce-a5f8d707d90f: 'Orbital Sim Orbits' # Orbital Sim Orbits
+    421366de-2591-4874-8aa1-0f0880cd8806: Velocity # Velocity
     466246f6-753b-4198-8067-18acf1a7d4cb: 'Light Curve Tool' # Light Curve Tool
     513634e9-3389-4e41-b769-9433ac34e35e: Widgets # Widgets
     547128fa-4529-4483-9968-66425996b69f: EN # EN
