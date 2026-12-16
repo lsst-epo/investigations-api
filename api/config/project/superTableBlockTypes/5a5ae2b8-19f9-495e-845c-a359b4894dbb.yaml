@@ -1,0 +1,41 @@
+changedFieldIndicator: 631408621
+field: 4ac30e99-8845-43db-8796-2597945bdb54 # Widget Data Table
+fieldLayouts:
+  f22d8e1e-83b8-404b-8d11-4d97063fe74c:
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            elementCondition: null
+            fieldUid: dda9f7ae-70ba-4c6e-b949-7b4ff755aa2e # Table Row
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 8e42d924-62ac-4d55-af28-1180a6c8c7a2
+            userCondition: null
+            warning: null
+            width: 100
+        name: Content
+        uid: ba8cbe4b-51dd-46cb-ac75-8791f8cb25f4
+        userCondition: null
+fields:
+  dda9f7ae-70ba-4c6e-b949-7b4ff755aa2e: # Table Row
+    columnSuffix: null
+    contentColumnType: string
+    fieldGroup: null
+    handle: tableRow
+    instructions: null
+    name: 'Table Row'
+    searchable: false
+    settings:
+      contentTable: '{{%matrixcontent_tablerow_1}}'
+      maxBlocks: null
+      minBlocks: null
+      propagationKeyFormat: null
+      propagationMethod: all
+    translationKeyFormat: null
+    translationMethod: site
+    type: craft\fields\Matrix

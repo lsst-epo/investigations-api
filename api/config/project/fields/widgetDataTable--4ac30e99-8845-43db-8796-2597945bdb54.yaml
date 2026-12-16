@@ -1,0 +1,30 @@
+columnSuffix: null
+contentColumnType: string
+fieldGroup: b0465285-e18b-4739-a3a5-cb0ec0571dd8 # Questions
+handle: widgetDataTable
+instructions: null
+name: 'Widget Data Table'
+searchable: false
+settings:
+  blockTypeFields: 0
+  changedFieldIndicator: 1888359931
+  columns:
+    __assoc__:
+      -
+        - dda9f7ae-70ba-4c6e-b949-7b4ff755aa2e # Table Row
+        -
+          __assoc__:
+            -
+              - width
+              - ''
+  contentTable: '{{%stc_widgetdatatable}}'
+  fieldLayout: row
+  maxRows: null
+  minRows: null
+  propagationKeyFormat: null
+  propagationMethod: all
+  selectionLabel: null
+  staticField: null
+translationKeyFormat: null
+translationMethod: none
+type: verbb\supertable\fields\SuperTableField

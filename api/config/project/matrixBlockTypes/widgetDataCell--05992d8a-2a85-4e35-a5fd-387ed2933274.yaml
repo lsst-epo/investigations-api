@@ -1,0 +1,112 @@
+field: dda9f7ae-70ba-4c6e-b949-7b4ff755aa2e # Table Row
+fieldLayouts:
+  56751964-8b54-47ca-be73-58288f345ed3:
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            elementCondition: null
+            fieldUid: eecba605-70ca-423e-80f9-97a88092ab84 # Widget
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 34250160-6dd4-4fcc-956d-73a207877977
+            userCondition: null
+            warning: null
+            width: 50
+          -
+            elementCondition: null
+            fieldUid: 42745cf1-cd47-42e5-9552-4f9308788b78 # Data Key
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 0224799f-0703-4fd4-a116-38eebf2f41fb
+            userCondition: null
+            warning: null
+            width: 50
+        name: Content
+        uid: 05e892b4-4293-4d35-bfd0-dbeaef065eee
+        userCondition: null
+fields:
+  42745cf1-cd47-42e5-9552-4f9308788b78: # Data Key
+    columnSuffix: ueuvkpbh
+    contentColumnType: text
+    fieldGroup: null
+    handle: dataKey
+    instructions: 'Key or label for the value that should render here once selected by the user.'
+    name: 'Data Key'
+    searchable: false
+    settings:
+      byteLimit: null
+      charLimit: null
+      code: true
+      columnType: null
+      initialRows: 4
+      multiline: false
+      placeholder: null
+      uiMode: normal
+    translationKeyFormat: null
+    translationMethod: none
+    type: craft\fields\PlainText
+  eecba605-70ca-423e-80f9-97a88092ab84: # Widget
+    columnSuffix: null
+    contentColumnType: string
+    fieldGroup: null
+    handle: widget
+    instructions: null
+    name: Widget
+    searchable: false
+    settings:
+      allowSelfRelations: false
+      branchLimit: null
+      localizeRelations: false
+      maintainHierarchy: false
+      maxRelations: null
+      minRelations: null
+      selectionCondition:
+        __assoc__:
+          -
+            - elementType
+            - craft\elements\Entry
+          -
+            - fieldContext
+            - global
+          -
+            - class
+            - craft\elements\conditions\entries\EntryCondition
+          -
+            - conditionRules
+            -
+              -
+                __assoc__:
+                  -
+                    - class
+                    - craft\elements\conditions\entries\TypeConditionRule
+                  -
+                    - uid
+                    - ef5d22ef-686a-4213-a011-d56150962e14
+                  -
+                    - operator
+                    - in
+                  -
+                    - values
+                    -
+                      - 297d2268-f298-40a1-bec3-a1c836a69e38 # Source Selector
+      selectionLabel: null
+      showSiteMenu: false
+      sources:
+        - 'section:28704998-935a-423b-a405-d4ad8b38efa2' # Widgets
+      targetSiteId: null
+      validateRelatedElements: false
+      viewMode: null
+    translationKeyFormat: null
+    translationMethod: site
+    type: craft\fields\Entries
+handle: widgetDataCell
+name: 'Widget Data Cell'
+sortOrder: 2
