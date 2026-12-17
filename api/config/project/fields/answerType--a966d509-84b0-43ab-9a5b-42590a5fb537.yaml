@@ -96,17 +96,6 @@ settings:
         -
           - default
           - ''
-    -
-      __assoc__:
-        -
-          - label
-          - 'Widget Data Table'
-        -
-          - value
-          - widgetDataTable
-        -
-          - default
-          - ''
 translationKeyFormat: null
 translationMethod: none
 type: craft\fields\Dropdown
