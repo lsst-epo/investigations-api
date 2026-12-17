@@ -17,6 +17,18 @@ fieldLayouts:
             userCondition: null
             warning: null
             width: 100
+          -
+            elementCondition: null
+            fieldUid: fa7ebca4-5023-46d2-9f5b-a064293d2acf # Data Key
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: c9a67aab-4cb0-4659-8eb7-ab8078b9749b
+            userCondition: null
+            warning: null
+            width: 100
         name: Content
         uid: ce17ee68-46d5-4229-9c00-af0d10d7aad8
         userCondition: null
@@ -81,6 +93,26 @@ fields:
     translationKeyFormat: null
     translationMethod: site
     type: craft\fields\Entries
+  fa7ebca4-5023-46d2-9f5b-a064293d2acf: # Data Key
+    columnSuffix: oxoxpntg
+    contentColumnType: text
+    fieldGroup: null
+    handle: dataKey
+    instructions: 'Optional. Specify a key for the data to render in this cell if the referenced question points to multiple possible values.'
+    name: 'Data Key'
+    searchable: false
+    settings:
+      byteLimit: null
+      charLimit: null
+      code: true
+      columnType: null
+      initialRows: 4
+      multiline: false
+      placeholder: null
+      uiMode: normal
+    translationKeyFormat: null
+    translationMethod: none
+    type: craft\fields\PlainText
 handle: previousQuestion
 name: 'Previous Question'
 sortOrder: 3
