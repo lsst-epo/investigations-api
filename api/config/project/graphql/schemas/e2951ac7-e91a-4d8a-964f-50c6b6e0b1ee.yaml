@@ -13,6 +13,7 @@ scope:
   - 'entrytypes.223398db-b3af-4a6c-b2ce-a5f8d707d90f:read' # Orbital Sim Orbits
   - 'entrytypes.75b9158d-af71-42ce-8daa-5a026215d2a9:read' # Sortable Table Data
   - 'entrytypes.d2006f59-c941-4e06-95be-95d38beee431:read' # Histogram Dataset
+  - 'entrytypes.b87e0c51-317b-4923-a5b9-8b46a687439c:read' # Hubble Plot Dataset
   - 'sections.075467b0-0dee-453c-9df0-0de6d2443cf8:read' # Homepage
   - 'entrytypes.6f0c128e-9978-41c2-b982-dcdf3933b0e2:read' # Homepage
   - 'sections.1a93d10f-deca-4e6b-a3e8-9baae53e7c47:read' # Investigations

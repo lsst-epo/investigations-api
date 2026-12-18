@@ -1,4 +1,4 @@
-dateModified: 1797467388
+dateModified: 1797552523
 elementSources:
   craft\elements\Entry:
     -
@@ -228,6 +228,7 @@ meta:
     9d3bd0d7-b293-4e2f-9c24-0554733df011: Text # Text
     9d45bd95-1da4-414e-871b-7f94cae491b4: 'Trend Line Label' # Trend Line Label
     9dd02c7d-79bc-45e1-b37f-727d10d3e990: 'Is Editable' # Is Editable
+    9e3f04cc-5515-456e-bc1a-a2c6fa0ab60a: Datasets # Datasets
     9ef2456c-1f93-4951-abad-bb38d9e1e152: Hero # Hero
     9fc49630-8ca5-4f95-be3e-cf1adc06e008: Images # Images
     10bfe164-c055-47a5-9acf-414d5c53b74a: 'X-axis Maximum' # X-axis Maximum
@@ -272,7 +273,7 @@ meta:
     55ef91b0-a2ba-4935-8d49-9e3e1d3dcc91: 'Reference Entries' # Reference Entries
     56bdf2e8-b9b4-425d-a189-fc7b22f5d169: 'Display Table' # Display Table
     58dc56f1-d17a-424b-9aac-650a83f6b919: 'Table Cell' # Table Cell
-    58fadcb1-b816-4101-b897-93ebdc5cb924: 'Hubble Plot Datasets' # Hubble Plot Datasets
+    58fadcb1-b816-4101-b897-93ebdc5cb924: 'Hubble Plot Points' # Hubble Plot Points
     060c8271-04e4-43af-9385-a7869562d048: 'Default Zoom' # Default Zoom
     61e0fe59-d439-429c-b783-2d71fe4c5d44: 'Y-axis Maximum' # Y-axis Maximum
     63eb31be-4e5d-4ca6-8939-fbf415dba501: 'Referenced Question Entry (Additional)' # Referenced Question Entry (Additional)
@@ -422,6 +423,7 @@ meta:
     b13f4459-60b8-4556-8f68-38f7bcf4f5cb: Assessments # Assessments
     b23a622a-4c70-4e4d-be4a-3b2fbc739d19: 'Y' # Y
     b78d733b-bfca-4d0c-9474-d40c87566945: 'Modified Julian Date' # Modified Julian Date
+    b87e0c51-317b-4923-a5b9-8b46a687439c: 'Hubble Plot Dataset' # Hubble Plot Dataset
     b395b9a6-a75c-432c-a719-39f38c6595bb: 'X-axis Value' # X-axis Value
     b9819ea2-2d0c-4527-91fe-7f650072d8cc: 'Responsive Assets' # Responsive Assets
     b70445d4-f7f5-4b99-89a8-7e917ec064d4: 'Y-axis Maximum' # Y-axis Maximum
@@ -529,7 +531,7 @@ meta:
     fcc60644-81ac-4f94-ad34-8bdaeeb4a6b6: 'Question Table' # Question Table
     fcfc14fd-28c8-4445-9f56-7c0fe24c0acf: Table # Table
     fd4ecb97-cf1b-46b4-8e4c-d17153d67d0c: 'Educator Pages' # Educator Pages
-    ff8c5f21-c685-48e2-bacc-37218aca4066: Dataset # Dataset
+    ff8c5f21-c685-48e2-bacc-37218aca4066: 'Dataset Point' # Dataset Point
     ff6964ee-dc07-4a6c-a911-14f43c581d0f: 'Option Label' # Option Label
 plugins:
   _canto-dam-assets:

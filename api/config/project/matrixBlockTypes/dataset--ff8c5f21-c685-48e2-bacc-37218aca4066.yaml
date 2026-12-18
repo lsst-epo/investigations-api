@@ -1,4 +1,4 @@
-field: 58fadcb1-b816-4101-b897-93ebdc5cb924 # Hubble Plot Datasets
+field: 58fadcb1-b816-4101-b897-93ebdc5cb924 # Hubble Plot Points
 fieldLayouts:
   c91519c5-39a7-4b81-b414-03e86253be6d:
     tabs:
@@ -296,5 +296,5 @@ fields:
     translationMethod: none
     type: craft\fields\PlainText
 handle: dataset
-name: Dataset
+name: 'Dataset Point'
 sortOrder: 1
