@@ -45,13 +45,13 @@ fieldLayouts:
             width: 50
           -
             elementCondition: null
-            fieldUid: 58fadcb1-b816-4101-b897-93ebdc5cb924 # Hubble Plot Datasets
+            fieldUid: 9e3f04cc-5515-456e-bc1a-a2c6fa0ab60a # Datasets
             instructions: null
-            label: Datasets
+            label: null
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
-            uid: 41509d16-8e6e-4acf-9561-17493c4458f8
+            uid: e33fefe7-55d9-4f17-b2f9-76f73ea01fb1
             userCondition: null
             warning: null
             width: 100
