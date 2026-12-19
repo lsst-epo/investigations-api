@@ -1,0 +1,14 @@
+columnSuffix: sxwgjnac
+contentColumnType: string(255)
+fieldGroup: 5599d188-862e-4717-b206-6aadd975c937 # Common
+handle: educatorVerification
+instructions: null
+name: 'Educator Verification'
+searchable: false
+settings:
+  maxLength: 255
+  types:
+    - url
+translationKeyFormat: null
+translationMethod: none
+type: craft\fields\Url

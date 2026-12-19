@@ -1,0 +1,65 @@
+tabs:
+  -
+    elementCondition:
+      class: craft\elements\conditions\users\UserCondition
+      conditionRules:
+        -
+          class: craft\elements\conditions\users\GroupConditionRule
+          operator: in
+          uid: e7f8eed3-9926-419b-a5e7-64d4233141ff
+          values:
+            - d8be03ce-7aeb-4141-b40e-ec39ec1c796f # Educators
+      elementType: craft\elements\User
+      fieldContext: global
+    elements:
+      -
+        elementCondition: null
+        fieldUid: 99aa6a7d-bcff-4194-aa32-04442aba3a95 # Educator approved
+        instructions: null
+        label: null
+        required: false
+        tip: null
+        type: craft\fieldlayoutelements\CustomField
+        uid: e03c4fd6-ed39-4a9f-88aa-4b549c147ccd
+        userCondition: null
+        warning: null
+        width: 100
+      -
+        elementCondition: null
+        fieldUid: aa477f26-340d-435e-9794-ac0cef623b06 # Institution
+        instructions: null
+        label: null
+        required: false
+        tip: null
+        type: craft\fieldlayoutelements\CustomField
+        uid: d63c0dd7-a7f0-4f4f-a24a-60a01a2ced62
+        userCondition: null
+        warning: null
+        width: 100
+      -
+        elementCondition: null
+        fieldUid: 30bcd973-c8bd-4e3f-9812-b2f09515baaf # Grade Levels
+        instructions: null
+        label: null
+        required: false
+        tip: null
+        type: craft\fieldlayoutelements\CustomField
+        uid: 163c02c9-8484-47e2-a70d-59fd9a447f1a
+        userCondition: null
+        warning: null
+        width: 100
+      -
+        elementCondition: null
+        fieldUid: 48540329-c893-4b07-9d48-2aadf9be54af # Educator Verification
+        instructions: null
+        label: null
+        required: false
+        tip: null
+        type: craft\fieldlayoutelements\CustomField
+        uid: 2c135c58-f388-4314-b720-057380c017fb
+        userCondition: null
+        warning: null
+        width: 100
+    name: Educators
+    uid: 8b1b4f7c-7f6a-4a06-92ec-a97fc55938a9
+    userCondition: null
