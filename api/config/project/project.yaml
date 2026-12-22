@@ -1,4 +1,4 @@
-dateModified: 1796839207
+dateModified: 1797968907
 elementSources:
   craft\elements\Entry:
     -
@@ -144,7 +144,7 @@ fs:
     url: '@assetsHeroesBaseURL'
 meta:
   __names__:
-    0af2d30e-a573-4642-921d-5cfbfd97dc19: Datasets # Datasets
+    0af2d30e-a573-4642-921d-5cfbfd97dc19: 'Histogram Datasets' # Histogram Datasets
     0d06751e-ecf9-4281-a754-8c818fb9353b: 'Color Filter Tool Block' # Color Filter Tool Block
     0d8d46b3-e717-4fd2-8c61-01c0b966f630: 'Filter Color Options' # Filter Color Options
     0d335b99-111b-4f79-ab51-e890179b337c: Heading # Heading
@@ -248,7 +248,6 @@ meta:
     28bf8eda-b10b-4aaa-98fd-d52d6c95ef57: Multiselect # Multiselect
     29f139cc-2d9b-4e10-afce-1e6a70105e2b: 'Multi-part Blocks' # Multi-part Blocks
     31fbc4c8-39c8-4581-9f41-875c99ea423b: Datasets # Datasets
-    31fcd5fe-d676-4e89-b56a-9bb769bf2765: Y-value # Y-value
     0032cd50-9ee1-418e-b9f9-971e93f359ed: PT # PT
     34ce437a-0ab5-47b3-8894-ff749aee20e9: 'Option Value' # Option Value
     37af5dda-9a0b-458a-b48c-1bd31b9170af: Validation # Validation
@@ -257,7 +256,6 @@ meta:
     41e80164-60be-4893-bcef-f68831d738f5: 'Fullscreen Video' # Fullscreen Video
     42a4cddb-b253-4aeb-b097-2073b5707677: 'Object Name' # Object Name
     42e7cc8d-a889-4715-a93e-d6d897644070: 'Object Caption' # Object Caption
-    42fb1f64-aea5-4799-bc43-5d65a1bdb2dd: Point # Point
     43cffcf1-c54b-45c3-b157-9bdefaa3ce36: Label # Label
     44fd0fea-2657-448a-a657-d4a5a56a869c: Callout # Callout
     46dabfa4-cec9-42f3-bf6c-394c08d268ff: 'X-axis Min' # X-axis Min
@@ -387,7 +385,6 @@ meta:
     a966d509-84b0-43ab-9a5b-42590a5fb537: 'Answer Type' # Answer Type
     a21669e6-f3bf-468a-b817-59c7345dd1c7: 'Cell Width' # Cell Width
     aac99cbe-8a05-4184-8002-b5cfc60bce94: 'Landing Navigation' # Landing Navigation
-    ab72fa36-7d27-4d81-b890-6847d2fafda9: 'Histogram Points' # Histogram Points
     acbeab84-efd2-4650-a701-48e1ba6e4a6e: 'Cell Content' # Cell Content
     ad74ba83-53f4-4102-94e9-e9eea0d31171: 'Galactic longitude' # Galactic longitude
     ad6237ea-0d14-4e5b-880e-767316434bcd: isEnabled # isEnabled
@@ -449,7 +446,6 @@ meta:
     d18f36fd-9d74-4ba6-b860-25958b1d9182: 'Alert Sources' # Alert Sources
     d39e8a9e-62b7-43c7-ba59-313bcf8022e3: Data # Data
     d42a99ba-072d-4a58-9140-42c3068a7cc7: Link # Link
-    d142b974-ee22-40a2-9c43-7210d1dae951: Label # Label
     d2006f59-c941-4e06-95be-95d38beee431: 'Histogram Dataset' # Histogram Dataset
     d4538f51-c82e-45f5-8ca3-4f2487eef3b9: 'Row Color' # Row Color
     d5901e55-99c9-441a-937e-05a065d6e60b: Maximum # Maximum
@@ -461,7 +457,6 @@ meta:
     dd4f7c39-ff32-47e4-b4eb-129bbf44b4a7: 'RTE Caption' # RTE Caption
     dd362aa4-c24c-4d2f-a867-d0baceacd50d: 'Object Name' # Object Name
     de62bfd1-4a89-4eef-901c-e9c2316c8327: Default # Default
-    df067eb4-facb-4158-8bea-2b115e58135c: X-value # X-value
     df8afd02-7d4c-48ba-a195-801deb77ba4d: Callouts # Callouts
     dfab6165-acc6-4a81-9d4a-50c69d1c1045: 'Color Filter Tool Objects' # Color Filter Tool Objects
     dffb5cde-7093-4b3c-b9f6-cfc6792ee7a1: 'Answer Options' # Answer Options
