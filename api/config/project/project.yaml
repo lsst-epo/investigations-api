@@ -1,4 +1,4 @@
-dateModified: 1797968907
+dateModified: 1798064244
 elementSources:
   craft\elements\Entry:
     -
@@ -237,6 +237,7 @@ meta:
     20bc5cf3-abe3-4d95-9b28-e5bc17d55720: 'Y-axis Label' # Y-axis Label
     20ce6c99-37f5-4f50-91fa-587e9f7ef466: Comparison # Comparison
     021f7cc6-93ec-4da4-9566-8d05c64d1725: Default # Default
+    22da5577-f1d6-4ab2-906a-1df5ef98a18c: 'Verified Educators' # Verified Educators
     23af80f1-9c3d-4b68-9513-c030ecd0ca96: 'Assessment Assets' # Assessment Assets
     23ca3082-ab51-4658-9872-cf7f31a9bd56: Images # Images
     24e5bfd8-45a1-4e03-a9ee-e013a26057ec: 'Light Curve Tool' # Light Curve Tool
