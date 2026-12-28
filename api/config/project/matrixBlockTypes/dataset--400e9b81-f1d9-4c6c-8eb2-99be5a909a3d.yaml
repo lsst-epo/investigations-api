@@ -1,4 +1,4 @@
-field: 0af2d30e-a573-4642-921d-5cfbfd97dc19 # Datasets
+field: 0af2d30e-a573-4642-921d-5cfbfd97dc19 # Histogram Datasets
 fieldLayouts:
   5dd69df4-88ac-4951-a2d4-d1e8fbe8239b:
     tabs:
@@ -10,7 +10,7 @@ fieldLayouts:
             fieldUid: e5a78268-0a01-44fc-befd-a3d4ead03df2 # Title
             instructions: null
             label: null
-            required: false
+            required: true
             tip: null
             type: craft\fieldlayoutelements\CustomField
             uid: 42aeb1e5-ac15-46e5-8b6b-c966be8e1f2f
@@ -141,7 +141,7 @@ fields:
       placeholder: null
       uiMode: normal
     translationKeyFormat: null
-    translationMethod: none
+    translationMethod: site
     type: craft\fields\PlainText
   d39e8a9e-62b7-43c7-ba59-313bcf8022e3: # Data
     columnSuffix: null
@@ -158,6 +158,35 @@ fields:
       maintainHierarchy: false
       maxRelations: 1
       minRelations: null
+      selectionCondition:
+        __assoc__:
+          -
+            - elementType
+            - craft\elements\Entry
+          -
+            - fieldContext
+            - global
+          -
+            - class
+            - craft\elements\conditions\entries\EntryCondition
+          -
+            - conditionRules
+            -
+              -
+                __assoc__:
+                  -
+                    - class
+                    - craft\elements\conditions\entries\TypeConditionRule
+                  -
+                    - uid
+                    - d8ee5daa-7ff8-4f96-b6dc-6538c21d5e33
+                  -
+                    - operator
+                    - in
+                  -
+                    - values
+                    -
+                      - d2006f59-c941-4e06-95be-95d38beee431 # Histogram Dataset
       selectionLabel: null
       showSiteMenu: false
       sources:
@@ -172,8 +201,8 @@ fields:
     columnSuffix: yobdgdzj
     contentColumnType: text
     fieldGroup: null
-    handle: text
-    instructions: null
+    handle: datasetTitle
+    instructions: 'The title that will be displayed to the student as the histogram label.'
     name: Title
     searchable: false
     settings:
@@ -186,7 +215,7 @@ fields:
       placeholder: null
       uiMode: normal
     translationKeyFormat: null
-    translationMethod: none
+    translationMethod: site
     type: craft\fields\PlainText
   faf7713a-5140-4c2c-bf6e-8f8fe5bbf43e: # X-axis Label
     columnSuffix: qxocuscd
@@ -206,7 +235,7 @@ fields:
       placeholder: null
       uiMode: normal
     translationKeyFormat: null
-    translationMethod: none
+    translationMethod: site
     type: craft\fields\PlainText
 handle: dataset
 name: Dataset

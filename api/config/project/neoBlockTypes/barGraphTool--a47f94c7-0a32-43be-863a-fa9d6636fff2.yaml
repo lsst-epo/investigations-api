@@ -22,6 +22,14 @@ fieldLayouts:
             warning: null
             width: 100
           -
+            dismissible: false
+            elementCondition: null
+            style: tip
+            tip: 'These top level X and Y-axis labels are used as the fallback for any that are missing or intentionally omitted from the dataset(s) below. This allows you to define the labels once if they are shared between all the datasets.'
+            type: craft\fieldlayoutelements\Tip
+            uid: 961277bb-03a6-4166-b1df-a1b5852a3f9f
+            userCondition: null
+          -
             elementCondition: null
             fieldUid: d9df041c-3556-450e-94e1-f37369daf5f3 # X-axis Label
             instructions: null
@@ -47,7 +55,7 @@ fieldLayouts:
             width: 50
           -
             elementCondition: null
-            fieldUid: 0af2d30e-a573-4642-921d-5cfbfd97dc19 # Datasets
+            fieldUid: 0af2d30e-a573-4642-921d-5cfbfd97dc19 # Histogram Datasets
             instructions: null
             label: null
             required: false

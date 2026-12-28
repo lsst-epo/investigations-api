@@ -33,13 +33,13 @@ fieldLayouts:
             width: 100
           -
             elementCondition: null
-            fieldUid: ab72fa36-7d27-4d81-b890-6847d2fafda9 # Histogram Points
+            fieldUid: a03e80f0-77ce-4b03-abf5-76a0deb264a9 # JSON
             instructions: null
             label: null
-            required: false
+            required: true
             tip: null
             type: craft\fieldlayoutelements\CustomField
-            uid: 46a8f9ec-b6d1-4773-b44b-189d695dd915
+            uid: 24b1fb5d-3599-4d44-8405-d4aafb0616e2
             userCondition: null
             warning: null
             width: 100
