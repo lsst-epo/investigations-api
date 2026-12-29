@@ -87,20 +87,8 @@ fieldLayouts:
             width: 50
           -
             elementCondition: null
-            fieldUid: d8664bd7-03aa-40f4-9b66-9a53dcd0cc9f # Show Tabs
-            instructions: null
-            label: null
-            required: false
-            tip: null
-            type: craft\fieldlayoutelements\CustomField
-            uid: 0f911b5c-7cc8-473e-869b-1db316f457a5
-            userCondition: null
-            warning: null
-            width: 50
-          -
-            elementCondition: null
             fieldUid: e1abca7c-6845-47f0-890a-78a292f05598 # Show Slope Line
-            instructions: null
+            instructions: 'Calculates and displays a slope line. '
             label: null
             required: false
             tip: null
@@ -109,6 +97,18 @@ fieldLayouts:
             userCondition: null
             warning: null
             width: 50
+          -
+            elementCondition: null
+            fieldUid: 02de0d90-afba-4546-8262-e9b66fcd6401
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 1e714008-964d-4cf0-a435-f4cf8316180c
+            userCondition: null
+            warning: null
+            width: 100
           -
             elementCondition: null
             fieldUid: 9dd02c7d-79bc-45e1-b37f-727d10d3e990 # Is Editable
@@ -121,6 +121,30 @@ fieldLayouts:
             userCondition: null
             warning: null
             width: 50
+          -
+            elementCondition: null
+            fieldUid: 10bfe164-c055-47a5-9acf-414d5c53b74a # X-axis Maximum
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: a500eaa9-e74f-46e7-b65e-828941a20afe
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 61e0fe59-d439-429c-b783-2d71fe4c5d44 # Y-axis Maximum
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 9f986f8a-d20a-483f-8bea-f521fdf23ef3
+            userCondition: null
+            warning: null
+            width: 100
         name: Display
         uid: 8aeb6f99-bdec-413c-8288-9ebe14337af5
         userCondition: null
