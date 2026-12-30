@@ -15,6 +15,8 @@ childBlocks:
   - supernovaDistanceDistribution
   - orbitalSimWidget
   - sortableTable
+  - hubblePlot
+  - hubblePlotter
 conditions: null
 description: ''
 enabled: true

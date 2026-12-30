@@ -1,0 +1,138 @@
+field: 53302e48-5c16-4e8e-8f37-b6199d61a523 # Plottable Galaxies
+fieldLayouts:
+  c2fcf6bf-90db-449c-af28-b1f3e5faffa0:
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            elementCondition: null
+            fieldUid: 8961a938-b14d-4152-97bb-c7def3078743 # Title
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 57da5956-a94c-4f65-aacb-7385da061e2f
+            userCondition: null
+            warning: null
+            width: 50
+          -
+            elementCondition: null
+            fieldUid: f5855581-1cdc-41a8-a259-eb37977d6425 # Color
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: fb7e2468-21d5-4fcf-8537-772c08aec3b0
+            userCondition: null
+            warning: null
+            width: 50
+        name: Content
+        uid: b0df8368-d9a7-4462-b41a-70480a216d5b
+        userCondition: null
+fields:
+  8961a938-b14d-4152-97bb-c7def3078743: # Title
+    columnSuffix: pnrvbtsp
+    contentColumnType: text
+    fieldGroup: null
+    handle: galaxyTitle
+    instructions: null
+    name: Title
+    searchable: false
+    settings:
+      byteLimit: null
+      charLimit: null
+      code: false
+      columnType: null
+      initialRows: 4
+      multiline: false
+      placeholder: null
+      uiMode: normal
+    translationKeyFormat: null
+    translationMethod: none
+    type: craft\fields\PlainText
+  f5855581-1cdc-41a8-a259-eb37977d6425: # Color
+    columnSuffix: nrxaxfhj
+    contentColumnType: string(6)
+    fieldGroup: null
+    handle: color
+    instructions: null
+    name: Color
+    searchable: false
+    settings:
+      columnType: null
+      options:
+        -
+          __assoc__:
+            -
+              - label
+              - Red
+            -
+              - value
+              - red
+            -
+              - default
+              - ''
+        -
+          __assoc__:
+            -
+              - label
+              - Orange
+            -
+              - value
+              - orange
+            -
+              - default
+              - ''
+        -
+          __assoc__:
+            -
+              - label
+              - Yellow
+            -
+              - value
+              - yellow
+            -
+              - default
+              - ''
+        -
+          __assoc__:
+            -
+              - label
+              - Green
+            -
+              - value
+              - green
+            -
+              - default
+              - ''
+        -
+          __assoc__:
+            -
+              - label
+              - Blue
+            -
+              - value
+              - blue
+            -
+              - default
+              - ''
+        -
+          __assoc__:
+            -
+              - label
+              - Purple
+            -
+              - value
+              - purple
+            -
+              - default
+              - ''
+    translationKeyFormat: null
+    translationMethod: none
+    type: craft\fields\Dropdown
+handle: galaxy
+name: Galaxy
+sortOrder: 1

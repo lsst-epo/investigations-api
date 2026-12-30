@@ -1,0 +1,14 @@
+columnSuffix: pvdokeuk
+contentColumnType: boolean
+fieldGroup: b0465285-e18b-4739-a3a5-cb0ec0571dd8 # Questions
+handle: showTrendLine
+instructions: null
+name: 'Show Trend Line'
+searchable: false
+settings:
+  default: false
+  offLabel: null
+  onLabel: null
+translationKeyFormat: null
+translationMethod: none
+type: craft\fields\Lightswitch

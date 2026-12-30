@@ -1,12 +1,12 @@
 columnSuffix: null
 contentColumnType: string
 fieldGroup: a21a42b0-7211-4d77-9071-47a06960fef4 # Widgets
-handle: hubblePlotDatasets
+handle: plottableGalaxies
 instructions: null
-name: 'Hubble Plot Datasets'
-searchable: true
+name: 'Plottable Galaxies'
+searchable: false
 settings:
-  contentTable: '{{%matrixcontent_hubbleplotdatasets}}'
+  contentTable: '{{%matrixcontent_plottablegalaxies}}'
   maxBlocks: null
   minBlocks: null
   propagationKeyFormat: null

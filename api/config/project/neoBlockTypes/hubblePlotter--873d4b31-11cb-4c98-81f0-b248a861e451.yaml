@@ -1,0 +1,40 @@
+childBlocks: null
+conditions: null
+description: ''
+enabled: true
+field: a46e7379-7773-4ce4-9c59-434567870f0c # Content Blocks
+fieldLayouts:
+  34add6d0-d264-4cb3-88a1-4c935354b23e:
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            elementCondition: null
+            fieldUid: 747ba463-b7a7-409e-a758-d482f989aaab # Hubble Plotter Tool
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: a287b30d-67af-4323-807b-8fdd7ec2aa9b
+            userCondition: null
+            warning: null
+            width: 100
+        name: Content
+        uid: 817f7cc3-3f8a-4485-b029-e9ccc56bacd9
+        userCondition: null
+group: 513634e9-3389-4e41-b769-9433ac34e35e # Widgets
+groupChildBlockTypes: true
+handle: hubblePlotter
+icon: null
+iconFilename: ''
+ignorePermissions: true
+maxBlocks: 0
+maxChildBlocks: 0
+maxSiblingBlocks: 0
+minBlocks: 0
+minChildBlocks: 0
+minSiblingBlocks: 0
+name: 'Hubble Plotter'
+topLevel: true

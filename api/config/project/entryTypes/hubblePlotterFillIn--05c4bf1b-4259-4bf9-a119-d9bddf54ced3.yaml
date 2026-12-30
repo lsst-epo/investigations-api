@@ -1,0 +1,113 @@
+fieldLayouts:
+  dd2e0d61-e1d5-48dc-8ace-e350b722736f:
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            autocapitalize: true
+            autocomplete: false
+            autocorrect: true
+            class: null
+            disabled: false
+            elementCondition: null
+            id: null
+            inputType: null
+            instructions: null
+            label: null
+            max: null
+            min: null
+            name: null
+            orientation: null
+            placeholder: null
+            readonly: false
+            requirable: false
+            size: null
+            step: null
+            tip: null
+            title: null
+            type: craft\fieldlayoutelements\entries\EntryTitleField
+            uid: 7952552b-26d1-4b71-b820-fe8d49926e30
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: f3e591aa-7e5c-492c-9b79-9b70851c73dd # Show Trend Line
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 173d95ac-ff9b-47bc-aea4-f2b7139da317
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 53302e48-5c16-4e8e-8f37-b6199d61a523 # Plottable Galaxies
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 25ad60d9-1452-4f56-a379-9e3b62b2e1b1
+            userCondition: null
+            warning: null
+            width: 100
+        name: Content
+        uid: 006792b4-043e-4333-a7ff-2425c1a434dd
+        userCondition: null
+      -
+        elementCondition: null
+        elements:
+          -
+            elementCondition: null
+            fieldUid: 9574e45a-8cfe-492b-860a-9f9a5b048da1 # Referenced Question Entry
+            instructions: 'Supply the plotted galaxies from a previously answered question. Setting a value here makes the galaxies data read-only.'
+            label: 'Plotted Galaxies Question Reference'
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: c0e98f48-8053-4db1-b1e3-9f592cb059f2
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: 63eb31be-4e5d-4ca6-8939-fbf415dba501 # Referenced Question Entry (Additional)
+            instructions: 'Supply the trend line from a previously answered question. Setting a value here makes the trend line read-only.'
+            label: 'Trend Line Question Reference'
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 0541cf7d-9191-43ff-84f8-b259035c1dcc
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            elementCondition: null
+            fieldUid: a03e80f0-77ce-4b03-abf5-76a0deb264a9 # JSON
+            instructions: 'A large set of points rendered as gray dots behind the primary data.'
+            label: 'Background Data'
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: aca9852f-2c88-40df-b57a-3786555fbef6
+            userCondition: null
+            warning: null
+            width: 100
+        name: Data
+        uid: e4962997-9ea8-45ad-a88f-85d249c5e301
+        userCondition: null
+handle: hubblePlotterFillIn
+hasTitleField: true
+name: 'Hubble Plotter (Fill-in)'
+section: 28704998-935a-423b-a405-d4ad8b38efa2 # Widgets
+showStatusField: true
+slugTranslationKeyFormat: null
+slugTranslationMethod: site
+sortOrder: 8
+titleFormat: null
+titleTranslationKeyFormat: null
+titleTranslationMethod: site

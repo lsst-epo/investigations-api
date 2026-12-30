@@ -172,6 +172,7 @@ meta:
     3d2f156c-e79c-44c4-bcc4-7963a5e70bac: 'Hubble Plot' # Hubble Plot
     3d1436c7-405b-4f39-9969-72d802bc684a: 'Show Details on Select' # Show Details on Select
     3e9ad357-be6a-4732-b068-33ca298d87db: 'Link text' # Link text
+    4ac30e99-8845-43db-8796-2597945bdb54: 'Widget Data Table' # Widget Data Table
     4b8139b2-36be-4510-aaeb-fa8579fb3273: 'Header Row' # Header Row
     4d4bea1a-66b1-4042-b30d-b5525fa9481d: Y-value # Y-value
     4e2a01a5-ed3f-4652-9d31-4c064ff91cc1: Label # Label
@@ -184,6 +185,7 @@ meta:
     05b71c40-b1ec-4b33-ac48-b9b0c7fc81b6: Description # Description
     5ba1ef40-9a18-42fc-8ed2-163173338bd2: 'Row Content' # Row Content
     5bfc1518-54f5-4b2a-86e8-02a16537b8cf: Y-value # Y-value
+    05c4bf1b-4259-4bf9-a119-d9bddf54ced3: 'Hubble Plotter (Fill-in)' # Hubble Plotter (Fill-in)
     05c88228-ab95-4d35-b01d-862621357c49: Title # Title
     5d5bf9ad-cc81-4b24-a0c7-92606dc0fed5: 'Default Value' # Default Value
     5d368cf9-f0a1-4097-8d89-fcf6b4e36e1b: Velocity # Velocity
@@ -226,6 +228,7 @@ meta:
     9d3bd0d7-b293-4e2f-9c24-0554733df011: Text # Text
     9d45bd95-1da4-414e-871b-7f94cae491b4: 'Trend Line Label' # Trend Line Label
     9dd02c7d-79bc-45e1-b37f-727d10d3e990: 'Is Editable' # Is Editable
+    9e3f04cc-5515-456e-bc1a-a2c6fa0ab60a: Datasets # Datasets
     9ef2456c-1f93-4951-abad-bb38d9e1e152: Hero # Hero
     9fc49630-8ca5-4f95-be3e-cf1adc06e008: Images # Images
     10bfe164-c055-47a5-9acf-414d5c53b74a: 'X-axis Maximum' # X-axis Maximum
@@ -268,9 +271,10 @@ meta:
     55ef91b0-a2ba-4935-8d49-9e3e1d3dcc91: 'Reference Entries' # Reference Entries
     56bdf2e8-b9b4-425d-a189-fc7b22f5d169: 'Display Table' # Display Table
     58dc56f1-d17a-424b-9aac-650a83f6b919: 'Table Cell' # Table Cell
-    58fadcb1-b816-4101-b897-93ebdc5cb924: 'Hubble Plot Datasets' # Hubble Plot Datasets
+    58fadcb1-b816-4101-b897-93ebdc5cb924: 'Hubble Plot Points' # Hubble Plot Points
     060c8271-04e4-43af-9385-a7869562d048: 'Default Zoom' # Default Zoom
     61e0fe59-d439-429c-b783-2d71fe4c5d44: 'Y-axis Maximum' # Y-axis Maximum
+    63eb31be-4e5d-4ca6-8939-fbf415dba501: 'Referenced Question Entry (Additional)' # Referenced Question Entry (Additional)
     69b9ee9d-95c5-46a4-a1df-61f6c44a26ad: 'Show Sibling Nav' # Show Sibling Nav
     69cb131c-4118-487d-84be-d370e75627bd: Text # Text
     71b3bf66-70f5-4af6-8020-aab77b765608: Video # Video
@@ -279,7 +283,9 @@ meta:
     75b9158d-af71-42ce-8daa-5a026215d2a9: 'Sortable Table Data' # Sortable Table Data
     77f02908-0342-4917-9d14-38f769d15c39: Pages # Pages
     79f2f742-966c-42df-9d04-8492d456325c: Minimum # Minimum
+    85b730e2-ba1c-438f-a9e1-5604965af1a5: 'Render Answers as Table' # Render Answers as Table
     87fc48a5-a399-4ce1-a7ca-2dadfd1e1445: 'Camera Filter Tool' # Camera Filter Tool
+    088c5276-f6ec-415d-8e6c-e2b659589ead: Distance # Distance
     90aa9610-a9c9-4531-95f8-d0068046ae25: 'Sort Options' # Sort Options
     97b1eac4-24b1-43ea-8973-96df51f3285a: Orientation # Orientation
     131ceffb-300f-415d-8cd5-a932d7529287: 'Read Only' # Read Only
@@ -287,6 +293,7 @@ meta:
     222de7cf-741d-4d1f-b274-acc85a3c454c: 'Link To' # Link To
     245ba5b2-e81f-46c5-83fc-9821fca74630: 'Overlap Hero' # Overlap Hero
     297d2268-f298-40a1-bec3-a1c836a69e38: 'Source Selector' # Source Selector
+    314d484a-c91a-4421-8383-b047e7d40509: 'Data Key' # Data Key
     325b9f09-b0da-44b6-9cd7-885d7a29e53c: CTA # CTA
     356c97b0-54e5-44bb-901e-9d92a314134f: FR # FR
     367fe8fa-1963-4fe0-9e02-3c0866c0b5bb: 'Color Filter Tool Block' # Color Filter Tool Block
@@ -302,9 +309,12 @@ meta:
     635c41e4-29a8-42de-965b-e30c5beb0685: Text # Text
     693f669b-ba6e-4c91-adad-2543fcd62554: 'Galactic Latitude' # Galactic Latitude
     721d7a12-d399-4504-bbeb-0fa6d88d72b7: 'Color Filter Tool Block' # Color Filter Tool Block
+    747ba463-b7a7-409e-a758-d482f989aaab: 'Hubble Plotter Tool' # Hubble Plotter Tool
     839bfa4f-5a09-4b32-b1eb-e0fef7b7beda: 'Table Row' # Table Row
     852df24b-f90e-486b-a371-b47ca241a84e: 'Y-axis Label' # Y-axis Label
     0858f6fa-7030-4326-943d-7242b6db3feb: Row # Row
+    873d4b31-11cb-4c98-81f0-b248a861e451: 'Hubble Plotter' # Hubble Plotter
+    895e6a0b-5dd3-4a78-943c-ff3d2640a4cb: Galaxy # Galaxy
     907a99bf-dc51-40c8-8117-c9686eddea0d: 'Include Scatter Plot' # Include Scatter Plot
     919ed98f-d33e-4fae-adc0-2253a155246f: 'Question Text' # Question Text
     986be506-1a98-4a56-9a16-1e2270071a95: isActive # isActive
@@ -322,17 +332,24 @@ meta:
     5548ce5c-5ad4-494e-93be-8ff129618d20: Text # Text
     5599d188-862e-4717-b206-6aadd975c937: Common # Common
     5699d06a-7ff0-418a-aef5-c1ac65d997ff: 'Table Cell' # Table Cell
+    05992d8a-2a85-4e35-a5fd-387ed2933274: 'Widget Data Cell' # Widget Data Cell
     6942a0c3-4eea-4597-a0ce-f8325e5bb06f: 'Isochrone Plot' # Isochrone Plot
     7543dced-6f4a-4963-80fe-ad215807e7ec: Objects # Objects
+    8059d936-ebe9-41e8-b121-3de602111ec8: 'Text Cell' # Text Cell
     8411ec2f-d089-4dbd-b1b1-5ab1f3bd1418: 'Nav Item' # Nav Item
+    8961a938-b14d-4152-97bb-c7def3078743: Title # Title
     9068dd8e-ad92-4925-ba1d-1fe180598462: Questions # Questions
+    9574e45a-8cfe-492b-860a-9f9a5b048da1: 'Referenced Question Entry' # Referenced Question Entry
     9748bbea-73ac-46cc-90b1-e6b8a6da31cd: Image # Image
     12542ae5-ac65-4cd8-bed8-12acd3c76abb: Max # Max
     23193ee2-e0a6-4405-8e0a-1ec6c93efe59: 'Sub Hero Text' # Sub Hero Text
     24907dba-daa7-4266-a917-8e6a8b7ad726: 'Filter Tool Actions' # Filter Tool Actions
     25548c53-93ad-43d8-b1b2-98ec35f624e1: Views # Views
     31815ced-cfa3-4ed2-a002-5705a2c6be4b: 'X-axis Minimum' # X-axis Minimum
+    42745cf1-cd47-42e5-9552-4f9308788b78: 'Data Key' # Data Key
+    47590eed-9326-455f-94f3-a764082c7d82: 'Previous Question' # Previous Question
     048379b3-5d56-46a2-bfe2-9690b4b57151: 'Investigation Entries' # Investigation Entries
+    53302e48-5c16-4e8e-8f37-b6199d61a523: 'Plottable Galaxies' # Plottable Galaxies
     54900b2d-b4ca-460f-a8e2-84db0ce759ac: Max # Max
     56651b9b-ef5e-4d00-9cfb-edfabbf54a7b: 'Vertical Alignment' # Vertical Alignment
     58870c93-0dd4-4657-89de-c08e599a2421: 'Full Width' # Full Width
@@ -344,6 +361,7 @@ meta:
     109801b3-a2ef-425d-ab7f-f816ea7dd13b: 'Table Cell' # Table Cell
     220292c8-0330-4dd4-aa84-f0eeec38fa4e: Text # Text
     223398db-b3af-4a6c-b2ce-a5f8d707d90f: 'Orbital Sim Orbits' # Orbital Sim Orbits
+    421366de-2591-4874-8aa1-0f0880cd8806: Velocity # Velocity
     466246f6-753b-4198-8067-18acf1a7d4cb: 'Light Curve Tool' # Light Curve Tool
     513634e9-3389-4e41-b769-9433ac34e35e: Widgets # Widgets
     547128fa-4529-4483-9968-66425996b69f: EN # EN
@@ -383,6 +401,7 @@ meta:
     a193e003-8cfa-4530-8d20-6d61a7deaf5e: 'Isochrone Plot' # Isochrone Plot
     a531c6b8-3ef6-480b-8840-babb586617bc: Options # Options
     a966d509-84b0-43ab-9a5b-42590a5fb537: 'Answer Type' # Answer Type
+    a7304bdf-a4cf-4631-8c1f-40faf7e7e10f: 'Trend Line Direction' # Trend Line Direction
     a21669e6-f3bf-468a-b817-59c7345dd1c7: 'Cell Width' # Cell Width
     aac99cbe-8a05-4184-8002-b5cfc60bce94: 'Landing Navigation' # Landing Navigation
     acbeab84-efd2-4650-a701-48e1ba6e4a6e: 'Cell Content' # Cell Content
@@ -402,12 +421,14 @@ meta:
     b13f4459-60b8-4556-8f68-38f7bcf4f5cb: Assessments # Assessments
     b23a622a-4c70-4e4d-be4a-3b2fbc739d19: 'Y' # Y
     b78d733b-bfca-4d0c-9474-d40c87566945: 'Modified Julian Date' # Modified Julian Date
+    b87e0c51-317b-4923-a5b9-8b46a687439c: 'Hubble Plot Dataset' # Hubble Plot Dataset
     b395b9a6-a75c-432c-a719-39f38c6595bb: 'X-axis Value' # X-axis Value
     b9819ea2-2d0c-4527-91fe-7f650072d8cc: 'Responsive Assets' # Responsive Assets
     b70445d4-f7f5-4b99-89a8-7e917ec064d4: 'Y-axis Maximum' # Y-axis Maximum
     ba6494d9-36e8-40ee-9284-c56783357043: 'Interaction Group' # Interaction Group
     bad8a706-ea60-4282-b1da-3c9ee5f2111a: Caption # Caption
     bd852c1a-87ab-46e1-b084-83fdcdd30b20: 'Focal Point Y' # Focal Point Y
+    bde9272d-836c-4e1c-b78f-72fed56ad6f2: 'Trend Line Label' # Trend Line Label
     be5b1aeb-8cbb-4460-a87d-d1ebe0a4fbf8: 'Group Name' # Group Name
     bf080076-0029-4fb7-9562-4da97d31c0b4: LaTeX # LaTeX
     bf8e5e1c-32ad-476f-b9fd-13bbc793c127: 'Orbital Datasets' # Orbital Datasets
@@ -417,6 +438,7 @@ meta:
     c1d3dd5f-2677-4a76-8db8-9a2b4db13536: Min # Min
     c4a0ba18-ffd2-4399-b068-0fac98fee410: 'Number Validator' # Number Validator
     c5aab8e2-1748-43cd-97ec-3164090edd1a: 'Content Images' # Content Images
+    c5c480fd-5dfd-4bef-964c-c6dec499fbef: 'Question Cell' # Question Cell
     c6d1924e-d9ec-4547-bb6d-bddb9b46b774: Description # Description
     c7fda13a-8354-4260-a736-ca9b23fc3309: 'Hubble Plot Block' # Hubble Plot Block
     c22e4947-7fbb-488a-994f-246c31e27b95: Image # Image
@@ -450,12 +472,13 @@ meta:
     d4538f51-c82e-45f5-8ca3-4f2487eef3b9: 'Row Color' # Row Color
     d5901e55-99c9-441a-937e-05a065d6e60b: Maximum # Maximum
     d6180a2a-48c9-42ce-a80f-8721282a126d: 'Previous Question' # Previous Question
-    d8664bd7-03aa-40f4-9b66-9a53dcd0cc9f: 'Show Tabs' # Show Tabs
+    d40537f1-fde7-45e1-9d3e-2dfee2d46a27: Text # Text
     d8836548-0241-427c-8773-5568687a5da0: Color # Color
     dc1c3484-f028-4653-982b-a84e287d4c61: Equation # Equation
     dd3a1151-8de9-46f6-995f-c721fa29a07b: Option # Option
     dd4f7c39-ff32-47e4-b4eb-129bbf44b4a7: 'RTE Caption' # RTE Caption
     dd362aa4-c24c-4d2f-a867-d0baceacd50d: 'Object Name' # Object Name
+    dda9f7ae-70ba-4c6e-b949-7b4ff755aa2e: 'Table Row' # Table Row
     de62bfd1-4a89-4eef-901c-e9c2316c8327: Default # Default
     df8afd02-7d4c-48ba-a195-801deb77ba4d: Callouts # Callouts
     dfab6165-acc6-4a81-9d4a-50c69d1c1045: 'Color Filter Tool Objects' # Color Filter Tool Objects
@@ -479,7 +502,10 @@ meta:
     ea329674-292b-4e75-ad2d-d2596a4ec77a: 'Complex Table' # Complex Table
     eab5ef36-47c5-4357-9922-35f77a678df8: 'Orbital Sim Block' # Orbital Sim Block
     ec3b0890-016d-4cf5-82e6-b7434faaa8dd: 'Complex Table' # Complex Table
+    ec8968a3-2c21-44d5-8cfe-230bf241480f: 'Hubble Plot (Fill-in)' # Hubble Plot (Fill-in)
+    eecba605-70ca-423e-80f9-97a88092ab84: Widget # Widget
     efbf1b30-4cb7-4361-9f45-016d119aec06: 'Right Column' # Right Column
+    f3e591aa-7e5c-492c-9b79-9b70851c73dd: 'Show Trend Line' # Show Trend Line
     f4b5a1d9-424f-4bc1-a2ea-37b302b8dc32: 'Investigation Grid' # Investigation Grid
     f5a2bb9c-1491-4439-a169-d9b2891433a1: Declination # Declination
     f5c1748c-ed4d-4945-b2ca-0c4750c1bdf9: 'Orbital Sim Data' # Orbital Sim Data
@@ -491,6 +517,8 @@ meta:
     f7469ef4-1cc6-4236-9a47-b0a7cad50b6a: X # X
     f8832ac4-1064-4c31-9390-109641d13d12: 'Question Parts' # Question Parts
     f37616ca-49e9-4621-9cf1-aad81eef7f50: FilterImage # FilterImage
+    f5855581-1cdc-41a8-a259-eb37977d6425: Color # Color
+    fa7ebca4-5023-46d2-9f5b-a064293d2acf: 'Data Key' # Data Key
     faf7713a-5140-4c2c-bf6e-8f8fe5bbf43e: 'X-axis Label' # X-axis Label
     fbb118b8-17f9-4ee4-8777-a330d2c3d75a: 'Featured Image' # Featured Image
     fbfbf05d-c7e1-4f6c-a093-47065f8d5095: Datasets # Datasets
@@ -499,7 +527,7 @@ meta:
     fcc60644-81ac-4f94-ad34-8bdaeeb4a6b6: 'Question Table' # Question Table
     fcfc14fd-28c8-4445-9f56-7c0fe24c0acf: Table # Table
     fd4ecb97-cf1b-46b4-8e4c-d17153d67d0c: 'Educator Pages' # Educator Pages
-    ff8c5f21-c685-48e2-bacc-37218aca4066: Dataset # Dataset
+    ff8c5f21-c685-48e2-bacc-37218aca4066: 'Dataset Point' # Dataset Point
     ff6964ee-dc07-4a6c-a911-14f43c581d0f: 'Option Label' # Option Label
 plugins:
   _canto-dam-assets:
